@@ -1,0 +1,62 @@
+.visualizations {
+  max-width: 1200px;
+}
+
+.visualizations-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 24px;
+}
+
+.visualization-card {
+  background: white;
+  border-radius: 8px;
+  padding: 24px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.visualization-preview {
+  margin-bottom: 16px;
+}
+
+.chart-placeholder {
+  height: 200px;
+  background: #f8f9fa;
+  border-radius: 6px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 64px;
+}
+
+.visualization-info h3 {
+  font-size: 18px;
+  color: #333;
+  margin-bottom: 8px;
+}
+
+.visualization-description {
+  color: #666;
+  font-size: 14px;
+  margin-bottom: 12px;
+}
+
+.visualization-meta {
+  display: flex;
+  justify-content: space-between;
+  font-size: 12px;
+  color: #999;
+  margin-bottom: 16px;
+}
+
+.chart-type {
+  background: #e9ecef;
+  padding: 2px 8px;
+  border-radius: 4px;
+  text-transform: capitalize;
+}
+
+.visualization-actions {
+  display: flex;
+  gap: 8px;
+}
