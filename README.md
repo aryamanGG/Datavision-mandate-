@@ -176,6 +176,33 @@ DATABASES = {
 }
 ```
 
+## Publish to GitHub
+
+The project is already a Git repository with an initial commit. To push it to GitHub:
+
+1. **Create a new repository on GitHub**
+   - Go to [github.com/new](https://github.com/new)
+   - Name it (e.g. `datavision` or `mandate`)
+   - Do **not** initialize with a README, .gitignore, or license (this repo already has them)
+   - Click **Create repository**
+
+2. **Add the remote and push** (replace `YOUR_USERNAME` and `YOUR_REPO` with your GitHub username and repo name):
+
+```bash
+cd /Users/aryaman/Desktop/mandate
+git remote add origin https://github.com/YOUR_USERNAME/YOUR_REPO.git
+git branch -M main
+git push -u origin main
+```
+
+Or with SSH:
+
+```bash
+git remote add origin git@github.com:YOUR_USERNAME/YOUR_REPO.git
+git branch -M main
+git push -u origin main
+```
+
 ## License
 
 This project is for educational/demonstration purposes.
